@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="phone-image">
+            <img src="https://via.placeholder.com/350x600" alt="Instagram">
+        </div>
+
+        <div class="login-section">
+            <div class="login-box">
+                <h1>Instagram</h1>
+
+                <input type="text" placeholder="Phone number, username, or email">
+                <input type="password" placeholder="Password">
+
+                <button>Log In</button>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <div class="signup-box">
+                <p>Don't have an account? <a href="#">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fafafa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+
+.phone-image img{
+    width:350px;
+}
+
+.login-section{
+    width:350px;
+}
+
+.login-box{
+    background:#fff;
+    border:1px solid #dbdbdb;
+    padding:40px;
+    text-align:center;
+}
+
+.login-box h1{
+    font-size:40px;
+    margin-bottom:30px;
+    font-family:cursive;
+}
+
+.login-box input{
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border:1px solid #dbdbdb;
+    border-radius:4px;
+}
+
+.login-box button{
+    width:100%;
+    padding:10px;
+    background:#0095f6;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+.login-box button:hover{
+    background:#1877f2;
+}
+
+.divider{
+    margin:20px 0;
+    position:relative;
+}
+
+.divider span{
+    background:#fff;
+    padding:0 10px;
+    color:#777;
+}
+
+.signup-box{
+    background:#fff;
+    border:1px solid #dbdbdb;
+    text-align:center;
+    padding:20px;
+    margin-top:10px;
+}
+
+a{
+    text-decoration:none;
+    color:#0095f6;
+}
